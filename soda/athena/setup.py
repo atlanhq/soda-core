@@ -8,7 +8,7 @@ description = "Soda Core Athena Package"
 
 requires = [
     f"soda-core=={package_version}",
-    "PyAthena>=2.2.0, <3.0",
+    "PyAthena>=3.35.4, <4.0",
 ]
 # TODO Fix the params
 setup(
